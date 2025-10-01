@@ -1,0 +1,55 @@
+.imoveis-destaque {
+  background-color: #f8f9fa; /* leve cinza para destacar a seção */
+}
+
+.imoveis-destaque h2 {
+  font-weight: 700;
+  color: #333;
+}
+
+.imoveis-destaque .card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.imoveis-destaque .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.imoveis-destaque .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+.imoveis-destaque .card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.imoveis-destaque .card-text {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.imoveis-destaque .text-primary {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.imoveis-destaque .btn {
+  border-radius: 25px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.imoveis-destaque .btn:hover {
+  background-color: #28a745; /* verde do seu tema */
+  color: #fff;
+  border-color: #28a745;
+}
